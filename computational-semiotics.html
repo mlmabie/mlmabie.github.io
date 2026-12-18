@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Computational semiotics as a unifying frame for Malachi Mabie's work on cognitive security, epistemics, language model behavior, and cybernetics.">
+  <title>Computational Semiotics &mdash; Malachi Mabie</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="site-nav">
+    <a href="/" class="nav-home">Malachi Mabie</a>
+    <div class="nav-links">
+      <a href="/about.html">About</a>
+      <a href="/work.html">Work</a>
+      <a href="/research.html">Research</a>
+      <a href="/writing/">Writing</a>
+      <a href="/mabie-industries.html">Consulting</a>
+      <a href="/resume.html">CV</a>
+      <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">&#9789;</button>
+    </div>
+  </nav>
+
+  <main class="essay">
+    <header class="essay-header">
+      <h1>Computational Semiotics</h1>
+      <p class="essay-subtitle">How signs are made, read, and trusted when the readers are people, models, and the systems between them.</p>
+      <p class="essay-meta">December 2026 &middot; A map of work that already existed under other names</p>
+    </header>
+
+    <aside class="synthesis-note" role="note"><strong>Provenance.</strong> Compiled with Claude from my published work and my own words. Every section links to its source; the subtitle and the sentences joining the sections are Claude&rsquo;s.</aside>
+
+    <article class="essay-content">
+      <p class="drop-cap">Cybernetics asked how a system steers by feedback. The question I keep returning to is one step earlier: what a signal in that loop means, to whom, and on what grounds it should be trusted. I think of computational semiotics as the new cybernetics, and as the one concept space that holds my work together.</p>
+      <p>Each section below names a strand and links to where it first appeared. The dates are the dates of that work, not of this page.</p>
+
+      <section class="source-preserve">
+        <h2>Signs under adversarial pressure</h2>
+        <p>Cognitive security is semiotics with an opponent. Unusual behavior is a sign that can mean threat or legitimate change, and a useful system has to tell the two apart, show the evidence behind its reading, and let an analyst challenge it.</p>
+        <p><strong>T-UEBA</strong> (RAM Laboratories, 2024 to 2025): principal investigator on tactical behavior analytics with heterogeneous temporal graphs, calibrated predictions, and analyst feedback. <strong>COG-SAFE</strong>: trust boundaries and accountable interactions among people, agents, and tools.</p>
+        <p><a href="/cogsec.html">Cognitive security</a> &middot; <a href="/ram-labs.html">RAM Labs</a> &middot; <a href="/syntheses/advisory-models-calibration-and-cognitive-security.html">Advisory models and calibration</a> (agent-produced synthesis)</p>
+      </section>
+
+      <section class="source-preserve">
+        <h2>Model testimony is a sign, not a witness</h2>
+        <p>When a language model describes its own inner state, the description is produced by the same distribution it claims to report on. An attractor in that distribution predicts the self-report whether or not anything veridical is happening inside the weights, so the report cannot count as independent evidence. Reading model behavior well means correlating what a model says against what it does and against its internal activations.</p>
+        <p><a href="/essays/katabasis.html">Katabasis: Why Alignment Is a Descent Problem</a> (November 2026) &middot; <a href="/essays/three-architectures-of-ascent.html">Three Alignment Architectures</a> (June 2026, revised November)</p>
+      </section>
+
+      <section class="source-preserve">
+        <h2>Grounding signs in checks</h2>
+        <p>Where data and ground truth are scarce, meaning has to be carried by the environment: exact artifacts, preserved provenance, stable object identity, typed relations, hard validators, and traces. A failure should become a localized correction signal instead of noise spread across a whole rollout.</p>
+        <p>The same rule runs through the engineering work. At Advanced Metal Research each robot run is bound to source revision, robot model, and calibration, so a result can be re-derived rather than trusted. In DL-Patcher and VULCAN, static analysis, fuzzing, and runtime verification supply the accept or reject signal on generated patches.</p>
+        <p><a href="/applied-epistemics.html">Applied Epistemics in Cursed Regions</a> (June 2026) &middot; <a href="/agent-environments.html">Agent post-training as environment design</a> (June 2026) &middot; <a href="/work.html">Selected work</a></p>
+      </section>
+
+      <section class="source-preserve">
+        <h2>Narrative, attention, and memetics</h2>
+        <p>The thread started before the tools did. In 2017 I was writing about how narrative bridges what we see, what we infer, and what we are prepared to believe, and about the implicit models we build and then act toward. In 2019 I described memetics as &ldquo;the pattern creation of pattern-recognizing processes,&rdquo; with self-systems and images of other systems mimicking each other in a feedback loop.</p>
+        <p><a href="/essays/fiction-is-all-that-is-seen.html">Fiction is All That is Seen</a> (2017) &middot; <a href="/essays/narrative-architecture.html">Narrative Architecture</a> (2017) &middot; <a href="/essays/compression-ecology.html">A Compression Ecology</a> (2019)</p>
+      </section>
+
+      <section class="source-preserve">
+        <h2>Threads I&rsquo;m pulling on</h2>
+        <ul>
+          <li>Cybernetics as a frame for learning systems: Wiener on feedback, Ashby&rsquo;s law of requisite variety.</li>
+          <li>Active inference and the cognitive security literature.</li>
+          <li>Christopher Alexander&rsquo;s pattern language, for software as well as theology.</li>
+          <li>Human-agent epistemics: how people and agents come to know things together, and how that goes wrong.</li>
+        </ul>
+      </section>
+
+      <section class="source-preserve">
+        <h2>Working rules</h2>
+        <p>&ldquo;Slop is when perception and intention are no longer linked.&rdquo; &ldquo;Game design is making the implicit explicit.&rdquo; Both are from my <a href="/marginalia.html">marginalia</a>, and both are claims about signs.</p>
+        <p><a href="/research.html">Research map</a> &middot; <a href="/writing/">Writing</a></p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer"><p>&nbsp;</p></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
