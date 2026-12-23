@@ -14,7 +14,7 @@ Personal site: work, research, essays, marginalia, music, and public graph views
 ├── archive.html            # Secondary material
 ├── about.html / now.html   # Bio and current focus
 ├── mechanical.html / music.html
-├── resume.html             # CV page (nav label: CV); links assets/resumes/malachi_mabie_cv.pdf
+├── resume.html             # CV page (nav label: CV); CV on request, no PDF hosted
 ├── marginalia.html         # Aphorisms & fragments
 ├── essays/                 # Long-form writing and blog posts
 ├── graph/                  # Interactive knowledge graph (3 topology views)
@@ -49,7 +49,7 @@ Experimental: `graph/`, `garden/`, `syntheses/`, and the archive. They keep thei
 
 ## Updating the CV
 
-The public CV is the comprehensive CV from the private resume-portfolio repo with the phone line redacted. When the CV changes, re-export it to `assets/resumes/malachi_mabie_cv.pdf` with the phone removed.
+No CV PDF is hosted on the site; the CV page offers it on request.
 
 ## Local Development
 
